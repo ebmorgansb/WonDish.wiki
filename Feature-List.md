@@ -2,17 +2,34 @@
 
 * New users can create an account with a username, email address, and password.
 * Users will be alerted if account credentials validations do not pass.
-* Existing users can log in and book a spot or leave a review for a spot
-* Logged in users can access their bookings and leave a review.
-* Logged in owners can update a spot, including adding photos.
+* Existing users can log in and create a dish page or a review onto an existing dish page
+* Logged in users can access their dish pages and/or reviews of dish pages
 
-## Spots
-* Users can view spots and images for each spot
-* Owners can create spots and update spots
-* Logged in users can make a booking for a spot
-* All information about spots location is required to create a spot.
+## Primary Reviews
+* Users can view all the primary reviews for dishes
+* Users can add primary reviews as well as remove those (delete would affect secondary reviews)
+* Logged in users can edit some fields in their primary review
+* If time permits the address field would be utilized for map to the side of the primary dish review
 
-## Reviews
-* Users can leave reviews for a spot.
-* Users can view reviews for a spot.
-* Users can delete their review for a spot
+## Secondary Reviews
+* Users can view all the secondary reviews for dishes
+* Users can add secondary reviews as well as remove them
+* Logged in users can edit some fields in their secondary review
+
+## Restaurants
+* Users can view the associated dishes on the restaurant page
+* User can create restaurants and delete them.
+* Users can edit some of the fields in the restaurant
+
+## Categories
+* Users can view the categories associated with a restaurant
+* Users can assign categories to a particular restaurant
+* Users can remove categories from a particular restaurant
+
+## Search
+* Users will have the ability to search for their favorite dish
+* Results will filter the database based off the name of the dish 
+* Extra functionality could be utilizing a location/map filter to narrow the results
+
+## Light mode/Dark mode
+* Allow user to toggle between light and dark mode
