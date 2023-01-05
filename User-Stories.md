@@ -40,9 +40,9 @@
 
 * As a logged in user, I want to be able to create a primary review for a dish:
   * When I'm on the `/` page:
-    * I can use the create a dish modal.
-      * Then be redirected to my dashboard '/dashboard'
+    * I can use the create a dish filter modal.
       * If a primary review exists for a dish and restaurant, a secondary review will be created and added to the primary
+
 
 
 ### Viewing Primary and Secondary reviews
