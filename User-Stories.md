@@ -41,24 +41,27 @@
 * As a logged in user, I want to be able to create a primary review for a dish:
   * When I'm on the `/` page:
     * I can use the create a dish filter modal.
-      * If a primary review exists for a dish and restaurant, a secondary review will be created and added to the primary
+    * If a primary review exists for a dish, a secondary review will be created and added to the primary review page
+      *The user will be redirected to the primary review page that has the secondary review 
+    * If the name field is unique a new Primary Review can be created for that specific dish 
+      *The user will be redirected to the new Primary Review page
 
 
 
 ### Viewing Primary and Secondary reviews
 
-* A search will redirect to '/dish' to display 
+* If a search matches the user will redirect to '/dish/:dishid' to display the reviews page
   * When I'm on the `/dish page:
-    * I can view the top 3 dishes and associate secondary reviews
+    * I can view the primary dish and associated secondary reviews
+* The slider on the main page can redirect the user to several primary dish pages.
 
 
 ### Updating Primary and Secondary Reviews
 
 * As a logged in user, I want to be able to edit my primary and secondary reviews by clicking an Edit button associated with the review anywhere that it appears.
-  * Only some of the fields should be edditable on the reviews
-    * Name and address should remain the same
+  * The user can edit the description, rating, and category fields
 
 ### Deleting Primary and Secondary Reviews
 
-* As a logged in user, I want to be able to delete my Primary review by clicking a Delete button associated with the primary review anywhere that it appears.
-  * When a Primary review is deleted the FIRST secondary review should be added as the primary
+* As a logged in user, I can delete my primary review if there is no associated secondary reviews.
+* As a logged in user I can delete the secondary reviews that I created.
