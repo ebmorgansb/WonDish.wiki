@@ -6,15 +6,15 @@
 * Logged in users can access their dish pages and/or reviews of dish pages
 
 ## Primary Reviews
-* Users can view all the primary reviews for dishes
-* Users can add primary reviews as well as remove those (delete would affect secondary reviews)
-* Logged in users can edit some fields in their primary review
+* Users can search for all the primary reviews
+* Users can add primary reviews and if there are not associated secondary reviews can be deleted
+* Users can edit some fields in their primary review
 * If time permits the address field would be utilized for map to the side of the primary dish review
 
 ## Secondary Reviews
-* Users can view all the secondary reviews for dishes
+* Users can view all the secondary reviews for dishes on the primary review page
 * Users can add secondary reviews as well as remove them
-* Logged in users can edit some fields in their secondary review
+* Users can edit some fields in their secondary review
 
 ## Restaurants
 * Users can view the associated dishes on the restaurant page
